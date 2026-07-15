@@ -1,0 +1,50 @@
+<svg viewBox="0 0 420 170" xmlns="http://www.w3.org/2000/svg" font-family="'Fira Code','Courier New',monospace">
+  <defs>
+    <linearGradient id="mv_bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a0f1e"/>
+      <stop offset="1" stop-color="#0d1a2b"/>
+    </linearGradient>
+    <linearGradient id="mv_accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#36BCF7"/>
+      <stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <filter id="mv_glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="2" y="2" width="416" height="166" rx="14" fill="url(#mv_bg)" stroke="url(#mv_accent)" stroke-width="1.5"/>
+  <rect x="2" y="2" width="416" height="166" rx="14" fill="none" stroke="#34d399" stroke-width="0.5" opacity="0.25"/>
+
+  <path d="M14 14 h22 M14 14 v22" stroke="#36BCF7" stroke-width="2" opacity="0.7"/>
+  <path d="M406 156 h-22 M406 156 v-22" stroke="#34d399" stroke-width="2" opacity="0.7"/>
+
+  <!-- analysis / scatter + match motif -->
+  <g transform="translate(60,85)" filter="url(#mv_glow)">
+    <!-- axes -->
+    <path d="M-32 34 h64 M-32 34 v-64" stroke="#36BCF7" stroke-width="1.6" opacity="0.6"/>
+    <!-- data points -->
+    <g fill="#34d399">
+      <circle cx="-20" cy="18" r="3"/>
+      <circle cx="-8" cy="6" r="3"/>
+      <circle cx="6" cy="-6" r="3"/>
+      <circle cx="20" cy="-20" r="3"/>
+    </g>
+    <g fill="#36BCF7">
+      <circle cx="-14" cy="24" r="2.6"/>
+      <circle cx="0" cy="14" r="2.6"/>
+      <circle cx="14" cy="-2" r="2.6"/>
+    </g>
+    <!-- match check -->
+    <path d="M-24 -14 l6 6 l12 -14" stroke="#5eead4" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text x="128" y="66" fill="#e8f6ff" font-size="22" font-weight="700" letter-spacing="0.5">matchVar</text>
+  <text x="128" y="90" fill="#36BCF7" font-size="12" letter-spacing="0.5">Variant Match Analysis</text>
+  <text x="128" y="114" fill="#34d399" font-size="10.5" opacity="0.9">&gt; thekaplanlab/</text>
+  <text x="128" y="130" fill="#34d399" font-size="10.5" opacity="0.9" xml:space="preserve">  ConVarT_matchVar_analysis</text>
+
+  <rect x="128" y="140" width="255" height="5" rx="2.5" fill="#0a0f1e" stroke="#34d399" stroke-width="0.6" opacity="0.5"/>
+  <rect x="128" y="140" width="165" height="5" rx="2.5" fill="url(#mv_accent)" opacity="0.8"/>
+</svg>
